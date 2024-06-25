@@ -1,4 +1,4 @@
-Welcome to the judo-management wiki!
+Tracks the overall requirements for the Judo management application.
 
 # Membership management
 
