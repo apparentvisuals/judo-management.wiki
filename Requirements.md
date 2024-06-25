@@ -4,17 +4,17 @@ Welcome to the judo-management wiki!
 
 First area to tackle as this is foundational to any other capabilities. Can replace Trackie and allow systems in other areas store the data.
 
-    - Member tracking
-    - Registration and payment
-    - Views for members/dojoshu/provincial/national
-    - Allow tournament from both shiai and kata to be linked to a given member
-    - Database
-        - Member Information
-        - Tournament records: from tournament software both shiai and kata
-        - Clinic records
-        - Event Registrations: to tournament software
-    - Clinic?
-        - Attendance
+- Member tracking
+- Registration and payment
+- Views for members/dojoshu/provincial/national
+- Allow tournament from both shiai and kata to be linked to a given member
+- Database
+ - Member Information
+ - Tournament records: from tournament software both shiai and kata
+ - Clinic records
+ - Event Registrations: to tournament software
+- Clinic?
+ - Attendance
 
 # Shiai Competition Management
 
