@@ -1,1 +1,0 @@
-Requirements for managing Judo memberships, renewals and event records.
