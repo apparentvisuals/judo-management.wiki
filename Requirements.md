@@ -9,12 +9,12 @@ First area to tackle as this is foundational to any other capabilities. Can repl
 - Views for members/dojoshu/provincial/national
 - Allow tournament from both shiai and kata to be linked to a given member
 - Database
- - Member Information
- - Tournament records: from tournament software both shiai and kata
- - Clinic records
- - Event Registrations: to tournament software
+    - Member Information
+    - Tournament records: from tournament software both shiai and kata
+    - Clinic records
+    - Event Registrations: to tournament software
 - Clinic?
- - Attendance
+    - Attendance
 
 # Shiai Competition Management
 
