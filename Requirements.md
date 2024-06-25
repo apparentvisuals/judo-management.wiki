@@ -13,10 +13,10 @@ First area to tackle as this is foundational to any other capabilities. Can repl
     - Tournament records: from tournament software both shiai and kata
     - Clinic records
     - Event Registrations: to tournament software
-- Clinic?
+- Clinic 2️⃣ 
     - Attendance
 
-# Shiai Competition Management
+# Shiai Management
 
 Should use existing software during initial development. Add enough to member management so that results can be tracked for members, viewable by clubs, Provincial and National. Provide connectivity via JC number, enough to provide integration with judoshiai and replace later.
 
@@ -28,16 +28,18 @@ Should use existing software during initial development. Add enough to member ma
         - other types
     - registrations
     - live streaming
+- Referee management 2️⃣ 
 
-# Kata Competition Management
+# Kata Management
 
 Existing software, add enough to sync results to membership management under member profiles with the same capability as tournament. Provide connectivity via JC number, enough to allow integration with kata judging software.
 
 - Tournaments
 - Training
 - Allow registrations to transfer seamlessly between this and membership management
+- Judge management 2️⃣ 
 
-# Club Management
+# Club Management 3️⃣ 
 
 Allow clubs to track its members and viewing of tournament results, membership status, etc. Provide connectivity via JC number, enough to provide integration with other existing software and tackle this later if needed.
 
