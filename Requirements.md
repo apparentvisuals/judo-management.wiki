@@ -39,7 +39,7 @@ Existing software, add enough to sync results to membership management under mem
 - Allow registrations to transfer seamlessly between this and membership management
 - Judge management 2️⃣ 
 
-# Club Management 3️⃣ 
+# Club Management
 
 Allow clubs to track its members and viewing of tournament results, membership status, etc. Provide connectivity via JC number, enough to provide integration with other existing software and tackle this later if needed.
 
