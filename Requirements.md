@@ -5,7 +5,7 @@ Tracks the overall requirements for the Judo management application.
 First area to tackle as this is foundational to any other capabilities. Can replace Trackie and allow systems in other areas store the data.
 
 - [Member Tracking](/apparentvisuals/judo-management/issues/1)
-- Registration and payment
+- [Registration and Payment](/apparentvisuals/judo-management/issues/2)
 - Views for members/dojoshu/provincial/national
 - Allow tournament from both shiai and kata to be linked to a given member
 - Database
