@@ -8,7 +8,7 @@ First area to tackle as this is foundational to any other capabilities. Can repl
 - [Registration and Payment](/apparentvisuals/judo-management/issues/2)
 - [Event Management](/apparentvisuals/judo-management/issues/3)
     - tournaments
-    - clinics
+    - clinics 2️⃣
 - [Member Views](/apparentvisuals/judo-management/issues/4)
     - members
     - club
@@ -20,8 +20,6 @@ First area to tackle as this is foundational to any other capabilities. Can repl
     - Tournament records: from tournament software both shiai and kata
     - Clinic records
     - Event Registrations: to tournament software
-- Clinic 2️⃣ 
-    - Attendance
 
 # Shiai Management
 
