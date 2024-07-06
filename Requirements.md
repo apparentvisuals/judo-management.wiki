@@ -6,8 +6,15 @@ First area to tackle as this is foundational to any other capabilities. Can repl
 
 - [Member Tracking](/apparentvisuals/judo-management/issues/1)
 - [Registration and Payment](/apparentvisuals/judo-management/issues/2)
-- Views for members/dojoshu/provincial/national
-- Allow tournament from both shiai and kata to be linked to a given member
+- [Event Management](/apparentvisuals/judo-management/issues/3)
+    - tournaments
+    - clinics
+- [Member Views](/apparentvisuals/judo-management/issues/4)
+    - members
+    - club
+    - provincial
+    - national
+- [Event Linking](/apparentvisuals/judo-management/issues/5)
 - Database
     - Member Information
     - Tournament records: from tournament software both shiai and kata
