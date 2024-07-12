@@ -1,6 +1,8 @@
+# Requirements
+
 Tracks the overall requirements for the Judo management application.
 
-# Membership management
+## Membership management
 
 First area to tackle as this is foundational to any other capabilities. Can replace Trackie and allow systems in other areas store the data.
 
@@ -20,7 +22,7 @@ First area to tackle as this is foundational to any other capabilities. Can repl
     - [Clinic Data Support](/apparentvisuals/judo-management/issues/8)
     - [Club Data Support](/apparentvisuals/judo-management/issues/9)
 
-# Shiai Management
+## Shiai Management
 
 Should use existing software during initial development. Add enough to member management so that results can be tracked for members, viewable by clubs, Provincial and National. Provide connectivity via JC number, enough to provide integration with judoshiai and replace later.
 
@@ -34,7 +36,7 @@ Should use existing software during initial development. Add enough to member ma
     - live streaming
 - Referee management 2️⃣ 
 
-# Kata Management
+## Kata Management
 
 Existing software, add enough to sync results to membership management under member profiles with the same capability as tournament. Provide connectivity via JC number, enough to allow integration with kata judging software.
 
@@ -43,7 +45,7 @@ Existing software, add enough to sync results to membership management under mem
 - Allow registrations to transfer seamlessly between this and membership management
 - Judge management 2️⃣ 
 
-# Club Management
+## Club Management
 
 Allow clubs to track its members and viewing of tournament results, membership status, etc. Provide connectivity via JC number, enough to provide integration with other existing software and tackle this later if needed.
 
