@@ -18,7 +18,7 @@ First area to tackle as this is foundational to any other capabilities. Can repl
 - [Shiai Data Support](/apparentvisuals/judo-management/issues/6)
 - [Kata Data Support](/apparentvisuals/judo-management/issues/7)
 - [Clinic Data Support](/apparentvisuals/judo-management/issues/8)
-- [Club Data Support](/apparentvisuals/judo-mnanagement/issues/9)
+- [Club Data Support](/apparentvisuals/judo-management/issues/9)
 - Database
     - Member Information
     - Tournament records: from tournament software both shiai and kata
