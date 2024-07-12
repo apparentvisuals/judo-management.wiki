@@ -5,6 +5,25 @@ Tracks the overall requirements for the Judo management application.
 ## Plan
 
 ```mermaid
+flowchart LR
+member[Membership Management]
+shiai_d[Shiai Data]
+kata_d[Kata Data]
+clinic_d[Clinic Data]
+club_d[Club Data]
+kata[Kata Management]
+shiai[Shiai Management]
+club[Club Management]
+clinic[Clinic Management]
+reg[Registration and Payment]
+event[Event Management]
+member --> event
+event --> shiai_d --> shiai
+event --> kata_d
+event --> club_d --> club
+event --> clinic_d --> clinic
+member --> reg
+kata --> kata_d
 ```
 
 ## Membership management
