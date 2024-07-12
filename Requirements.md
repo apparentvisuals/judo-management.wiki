@@ -1,6 +1,11 @@
-# Requirements
+## Overview
 
 Tracks the overall requirements for the Judo management application.
+
+## Plan
+
+```mermaid
+```
 
 ## Membership management
 
